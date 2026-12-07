@@ -1,3 +1,4 @@
+ 
 # AIC354 — Machine Learning Assignment 03
 
 **Course:** Machine Learning Fundamentals (AIC354)  
@@ -72,3 +73,7 @@ Clustering depends on scaling, distance metrics and parameter choices. ANN resul
 - **Registration No.:** [Your registration number]
 - **Section/Semester:** [Your section and semester]
 - **Instructor:** Ms. Raheela Shahzadi
+ 
+# AIC354-ML-Assignment
+AIC354 Machine Learning Fundamentals – Assignment 3 covering Clustering Algorithms, Artificial Neural Networks and Backpropagation.
+  5550f886533b36e6737c5909e25c04b559bb2b7f
