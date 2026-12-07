@@ -1,0 +1,9 @@
+flowchart LR
+ A[Input features or image pixels] --> B[Hidden layer 1: ReLU]
+ B --> C[Hidden layer 2: ReLU]
+ C --> D[Output: Sigmoid]
+ D --> E[Prediction]
+ E --> F[Loss vs actual label]
+ F --> G[Backpropagation: gradients]
+ G --> H[Optimizer updates weights and biases]
+ H --> B

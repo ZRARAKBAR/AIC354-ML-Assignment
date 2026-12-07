@@ -1,0 +1,7 @@
+# Conclusions — Assignment 03
+
+## Clustering summary
+Clustering is an unsupervised learning approach that discovers groups without predefined class labels. K-Means assigns observations to a selected number of clusters and is useful for compact, approximately spherical groups, but K must be selected and outliers can affect the result. DBSCAN identifies dense regions and can mark isolated observations as noise, making it useful when irregular shapes and outliers matter. Hierarchical clustering builds nested groups that can be inspected through a dendrogram and different linkage rules. These methods address different grouping needs; preprocessing, distance choice and parameter selection influence their results.
+
+## ANN summary
+An artificial neural network learns relationships between input features and target outputs through connected layers of artificial neurons. During forward propagation, inputs are combined with weights and biases, passed through activation functions and converted into predictions. A loss function measures the difference between predictions and actual targets. Backpropagation calculates how the loss changes with respect to weights and biases, and an optimizer updates those parameters to reduce future error. A learning rate that is too high can make training unstable, while one that is too low can make learning slow. Performance must be evaluated on unseen data and interpreted in light of data quality and limitations.
