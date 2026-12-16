@@ -21,7 +21,7 @@ This repository organizes the practical work, datasets, generated results, figur
 ```text
 AIC354-ML-Assignment/
 ├── README.md
-├── Assignment-03.pdf       # Add the original instructor PDF here
+├── Assignment-03.pdf      
 ├── requirements.txt
 ├── work/
 │   ├── notebooks/
