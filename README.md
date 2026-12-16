@@ -69,9 +69,9 @@ Random seeds are fixed where possible. Run all cells yourself and use only the r
 Clustering depends on scaling, distance metrics and parameter choices. ANN results depend on data quality, preprocessing, architecture, training settings and test-set composition. The medical-image model is an educational experiment and must not be used for diagnosis.
 
 ## Student information
-- **Student:** [Your full name]
-- **Registration No.:** [Your registration number]
-- **Section/Semester:** [Your section and semester]
+- **Student:** MUHAMMAD ZRAR AKBAR
+- **Registration No.:** SP24-BCS-049
+- **Section/Semester:** A/6TH
 - **Instructor:** Ms. Raheela Shahzadi
  
 # AIC354-ML-Assignment
